@@ -44,10 +44,10 @@ dependencies {
 
   compileOnly("com.datastax.oss:java-driver-core:4.17.0")
 
-  compileOnly("org.json:json:20260814")
+  compileOnly("org.json:json:20261213")
   compileOnly("commons-io:commons-io:2.22.0")
 
-  compileOnly("org.springframework.boot:spring-boot-starter-web:4.2.0")
+  compileOnly("org.springframework.boot:spring-boot-starter-web:4.2.1")
 
   compileOnly("io.jsonwebtoken:jjwt:0.13.0")
 
@@ -57,7 +57,7 @@ dependencies {
 
   compileOnly("com.maxmind.geoip2:geoip2:5.3.0")
 
-  compileOnly("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261110.1")
+  compileOnly("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261228.1")
 }
 
 tasks.test {
